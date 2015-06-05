@@ -27,7 +27,7 @@ Copy the entire website to your hard disk, e.g. D:\GroupManagementTool.
 
 #### Open IIS Management and add it as a new website
 
-![https://cloud.githubusercontent.com/assets/11002556/7530716/453aefb6-f580-11e4-95f4-c945bf29c819.png](iis1)
+![iis1](https://cloud.githubusercontent.com/assets/11002556/7530716/453aefb6-f580-11e4-95f4-c945bf29c819.png)
 
 #### Verify that ASP.Net 4 is allowed
 
