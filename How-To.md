@@ -19,7 +19,7 @@ This is required as Kerberos will be used for authentication, trusting for deleg
 ![spn1](https://cloud.githubusercontent.com/assets/11002556/7530714/452dc674-f580-11e4-8568-c22c0c2c778e.png)
 ![spn2](https://cloud.githubusercontent.com/assets/11002556/7530720/45422c90-f580-11e4-803d-23863cfad7ea.png)
 
-[kerbtrust](https://cloud.githubusercontent.com/assets/11002556/7530716/453aefb6-f580-11e4-95f4-c945bf29c819.png)
+![kerbtrust](https://cloud.githubusercontent.com/assets/11002556/7530716/453aefb6-f580-11e4-95f4-c945bf29c819.png)
 
 
 ### IIS
@@ -27,7 +27,7 @@ Copy the entire website to your hard disk, e.g. D:\GroupManagementTool.
 
 #### Open IIS Management and add it as a new website
 
-![iis1](https://cloud.githubusercontent.com/assets/11002556/7530716/453aefb6-f580-11e4-95f4-c945bf29c819.png)
+...
 
 #### Verify that ASP.Net 4 is allowed
 
