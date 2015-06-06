@@ -4,5 +4,6 @@ This free self service portal provides your users in Active Directory an easy wa
 [Group Management Tool](http://juanito99.github.io/GroupManagementtool/)
 
 
-To get this tool running a few steps are required. The How-To in the 'pages' box will guide you step by step.
+To get this tool running a few steps are required. 
+Step by step: [How-To](https://github.com/Juanito99/GroupManagementtool/wiki/How-To)
 
