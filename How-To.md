@@ -7,6 +7,7 @@
 - .net Framework 4.5.1
 - less than 10 MB disk space
 
+
 ### DNS 
 Define a name under which this service should be found and create A or Alias for the IP of the IIS that will host the page. - As example http://adgmt.
 
@@ -25,7 +26,7 @@ This is required as Kerberos will be used for authentication, trusting for deleg
 ### IIS
 Copy the entire website to your hard disk, e.g. D:\GroupManagementTool.
 
-#### Open IIS Management and add it as a new website
+** Open IIS Management and add it as a new website **
 
 ![iis-add](https://cloud.githubusercontent.com/assets/11002556/7530719/453fdbfc-f580-11e4-8fe6-66e0de17441b.png)
 
