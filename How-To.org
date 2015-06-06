@@ -69,20 +69,20 @@ _Keep unchanged: System FC, Administrators FC, Users RO_
 **User-Export.ps1**
 This script exports all the users which can be added to groups. Customize the script to avoid 'admin' or 'generic' accounts and to save the output text file to App_Data folder. 
 
-Example output file:
+Example output file (without bullet points):
 
-`Abuseta, Khaled; AbuKha`
-`Bartel, Karina; BarKa`
-`Chang, David; ChaDa`
-`Erdogan, Cahit; ErdCa`
-`Gu, Peter; GuPet`
+* Abuseta, Khaled; AbuKha
+* Bartel, Karina; BarKa
+* Chang, David; ChaDa
+* Erdogan, Cahit; ErdCa
+* Gu, Peter; GuPet
 
 
 **Group-Export.ps1**
 This script exports all groups which have 'managedBy' attribute plus 'Manager can update membership lists' checked. Customize it to avoid generic Groups and to save the output text file to App_Data folder.
 
-Example output file:
+Example output file (without bullet points):
 
-`CN=TM-Plant Managers,OU=Groups,OU=CNSOU,DC=adswork,DC=loc#ErdCa`
-`CN=Brazil Opex TIM 001,OU=Distribution Lists,OU=BRCWB,DC=adswork,DC=loc#BarKa`
-`CN=Service-Locations_Nopper,OU=Distribution Lists,OU=DEESS,DC=adswork,DC=loc#IT-Assistant`
+* CN=TM-Plant Managers,OU=Groups,OU=CNSOU,DC=adswork,DC=loc#ErdCa
+* CN=Brazil Opex TIM 001,OU=Distribution Lists,OU=BRCWB,DC=adswork,DC=loc#BarKa
+* CN=Service-Locations_Nopper,OU=Distribution Lists,OU=DEESS,DC=adswork,DC=loc#IT-Assistant
