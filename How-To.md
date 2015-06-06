@@ -1,4 +1,4 @@
-## Server setup
+## Setup
 
 ### Requirement:
 - Active Directory
@@ -27,7 +27,7 @@ Copy the entire website to your hard disk, e.g. D:\GroupManagementTool.
 
 #### Open IIS Management and add it as a new website
 
-...
+![iis-add](https://cloud.githubusercontent.com/assets/11002556/7530719/453fdbfc-f580-11e4-8fe6-66e0de17441b.png)
 
 #### Verify that ASP.Net 4 is allowed
 
