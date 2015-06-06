@@ -63,3 +63,24 @@ e.g. D:\GroupManagementTool.
 ![NTFS3](https://cloud.githubusercontent.com/assets/11002556/7530715/452f893c-f580-11e4-968b-2ab69149bf0f.png)
 _Keep unchanged: System FC, Administrators FC, Users RO_
 
+
+### Scheduled Tasks
+
+**User-Export.ps1**
+This script exports all the users which can be added to groups. Customize the script to avoid 'admin' or 'generic' accounts and to save the output text file to App_Data folder. 
+
+Example output file:
+_Abuseta, Khaled; AbuKha_
+_Bartel, Karina; BarKa_
+_Chang, David; ChaDa_
+_Erdogan, Cahit; ErdCa_
+_Gu, Peter; GuPet_
+
+
+**Group-Export.ps1**
+This script exports all groups which have 'managedBy' attribute plus 'Manager can update membership lists' checked. Customize it to avoid generic Groups and to save the output text file to App_Data folder.
+
+Example output file:
+_CN=TM-Plant Managers,OU=Groups,OU=CNSOU,DC=adswork,DC=loc#ErdCa_
+_CN=Brazil Opex TIM 001,OU=Distribution Lists,OU=BRCWB,DC=adswork,DC=loc#BarKa_
+_CN=Service-Locations_Nopper,OU=Distribution Lists,OU=DEESS,DC=adswork,DC=loc#IT-Assistant_
