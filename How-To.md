@@ -24,14 +24,35 @@ This is required as Kerberos will be used for authentication, trusting for deleg
 
 
 ### IIS
-Copy the entire website to your hard disk, e.g. D:\GroupManagementTool.
 
-**** Open IIS Management and add it as a new website
+**Copy the entire website to your hard disk**,
+e.g. D:\GroupManagementTool.
+
+**Open IIS Management and add it as a new website**
 
 ![iis-add](https://cloud.githubusercontent.com/assets/11002556/7530719/453fdbfc-f580-11e4-8fe6-66e0de17441b.png)
 
-#### Verify that ASP.Net 4 is allowed
+**Verify that ASP.Net 4 is allowed**
 
 ![iis-asp1](https://cloud.githubusercontent.com/assets/11002556/7530718/453fb26c-f580-11e4-9be2-01a554539dc3.png)
 ![iis-asp2](https://cloud.githubusercontent.com/assets/11002556/7530717/453b3c28-f580-11e4-83e5-261506491afb.png)
+
+**On site level, configure Authentication**
+![iis-auth](https://cloud.githubusercontent.com/assets/11002556/7530722/455ea438-f580-11e4-8b73-b46975727353.png)
+
+**Enable ONLY Windows Authentication and ASP.NET Impersonation**
+![iis-auth2](https://cloud.githubusercontent.com/assets/11002556/7530721/455e7a30-f580-11e4-999b-a7b11c7cfc9a.png)
+
+**Configure Advanced Settings for Windows Authentication**
+![iis-auth3](https://cloud.githubusercontent.com/assets/11002556/7530725/45b14c24-f580-11e4-93d8-b02154a6364c.png)
+
+**Choose Only Kerberos as Provider**
+![iis-auth4](https://cloud.githubusercontent.com/assets/11002556/7530724/45ab14c6-f580-11e4-998b-a093c18d687e.png)
+
+**Set 'ReadOnly' Permissions for the resource Pool User**
+![NTFS2](https://cloud.githubusercontent.com/assets/11002556/7530726/45ddf13e-f580-11e4-9eb5-194fda817cfb.png)
+
+**Change the other NTFS permissions according to the screenshot**
+![NTFS3](https://cloud.githubusercontent.com/assets/11002556/7530715/452f893c-f580-11e4-968b-2ab69149bf0f.png)
+__(Keep unchanged: System FC, Administrators FC, Users RO)__
 
