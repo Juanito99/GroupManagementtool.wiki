@@ -71,11 +71,11 @@ This script exports all the users which can be added to groups. Customize the sc
 
 Example output file:
 
-_Abuseta, Khaled; AbuKha_
-_Bartel, Karina; BarKa_
-_Chang, David; ChaDa_
-_Erdogan, Cahit; ErdCa_
-_Gu, Peter; GuPet_
+`Abuseta, Khaled; AbuKha`
+`Bartel, Karina; BarKa`
+`Chang, David; ChaDa`
+`Erdogan, Cahit; ErdCa`
+`Gu, Peter; GuPet`
 
 
 **Group-Export.ps1**
@@ -83,6 +83,6 @@ This script exports all groups which have 'managedBy' attribute plus 'Manager ca
 
 Example output file:
 
-_CN=TM-Plant Managers,OU=Groups,OU=CNSOU,DC=adswork,DC=loc#ErdCa_
-_CN=Brazil Opex TIM 001,OU=Distribution Lists,OU=BRCWB,DC=adswork,DC=loc#BarKa_
-_CN=Service-Locations_Nopper,OU=Distribution Lists,OU=DEESS,DC=adswork,DC=loc#IT-Assistant_
+`CN=TM-Plant Managers,OU=Groups,OU=CNSOU,DC=adswork,DC=loc#ErdCa`
+`CN=Brazil Opex TIM 001,OU=Distribution Lists,OU=BRCWB,DC=adswork,DC=loc#BarKa`
+`CN=Service-Locations_Nopper,OU=Distribution Lists,OU=DEESS,DC=adswork,DC=loc#IT-Assistant`
